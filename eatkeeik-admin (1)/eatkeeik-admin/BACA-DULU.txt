@@ -1,0 +1,27 @@
+EATKEEIK ADMIN — VERSI HOSTING SENDIRI
+======================================
+
+Cara upload:
+1. Extract zip ini.
+2. Upload file index.html ke folder public_html (cPanel) / root hosting domain kamu.
+   Bisa juga drag-drop folder ini ke Netlify, Vercel, atau GitHub Pages.
+3. Buka domain kamu — selesai. Pastikan pakai https:// supaya tombol salin & unduh jalan.
+
+Yang JALAN di versi ini:
+- Tempel & baca FORM ORDER KUE otomatis
+- Form order, cek order ganda, status bayar, sisa bayar
+- Rekap bulanan, grafik, produk terjual, grafik 7 hari
+- Pengeluaran (input + rekap laba)
+- Struk detail order, pesan & tombol chat WA
+- Unduh Excel / CSV, backup & pulihkan (.json)
+
+PERBEDAAN dengan versi di Claude:
+- Data tersimpan di BROWSER perangkat yang dipakai (localStorage), bukan online.
+  Artinya: data di HP admin A tidak kelihatan di laptop admin B, dan bisa hilang
+  kalau cache/data browser dihapus. -> Rutin klik "Unduh backup" (tab Semua order).
+  Pindah perangkat: unduh backup di perangkat lama, "Pulihkan dari file" di perangkat baru.
+- Baca nominal foto bukti transfer & nota TIDAK otomatis (butuh layanan AI di server).
+  Ketik nominal di kolom "Nominal di bukti" / kolom total pengeluaran.
+
+Kalau mau data online bersama (banyak admin) + baca foto otomatis di domain sendiri,
+perlu ditambah database (mis. Firebase/Supabase) dan server kecil untuk AI — bisa dibuatkan.
